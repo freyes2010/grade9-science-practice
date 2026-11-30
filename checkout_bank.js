@@ -942,7 +942,7 @@ const CHECKOUT_BANK = [
     "ref": "Checkout — Moments of Discovery",
     "q": "Identify one important similarity and one difference between the experiences in “Checkouts” and “Fifteen.”",
     "why": "Both selections show young characters facing experiences that prompt self-discovery. In “Checkouts,” the experience centers on attraction, anticipation, and a missed connection; in “Fifteen,” it centers on imagination interrupted by helping an injured stranger.",
-    "pages": "Printed pp. 281, 284–286; PDF pp. 1, 4, 6",
+    "pages": "Printed pp. 281, 284–286; PDF pp. 1, 4–6",
     "type": "short",
     "answerKey": "Both selections show young characters facing experiences that prompt self-discovery. In “Checkouts,” the experience centers on attraction, anticipation, and a missed connection; in “Fifteen,” it centers on imagination interrupted by helping an injured stranger.",
     "keywords": [
