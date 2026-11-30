@@ -1,7 +1,7 @@
 const CHECKOUT_BANK = [
   {
     "id": "CHK-001",
-    "topic": "Checkout",
+    "topic": "Introduction & Cross-Text",
     "section": "Literary Concepts & Vocabulary",
     "ref": "Checkout — Moments of Discovery",
     "q": "According to the introduction, what is irony?",
@@ -18,7 +18,7 @@ const CHECKOUT_BANK = [
   },
   {
     "id": "CHK-002",
-    "topic": "Checkout",
+    "topic": "Introduction & Cross-Text",
     "section": "Literary Concepts & Vocabulary",
     "ref": "Checkout — Moments of Discovery",
     "q": "Why can irony be used in a literary work?",
@@ -35,7 +35,7 @@ const CHECKOUT_BANK = [
   },
   {
     "id": "CHK-003",
-    "topic": "Checkout",
+    "topic": "Introduction & Cross-Text",
     "section": "Literary Concepts & Vocabulary",
     "ref": "Checkout — Moments of Discovery",
     "q": "Which statement best describes the shared theme identified for “Checkouts” and “Fifteen”?",
@@ -52,7 +52,7 @@ const CHECKOUT_BANK = [
   },
   {
     "id": "CHK-004",
-    "topic": "Checkout",
+    "topic": "Introduction & Cross-Text",
     "section": "Literary Concepts & Vocabulary",
     "ref": "Checkout — Moments of Discovery",
     "q": "What does the reading strategy “Relating to Personal Experience” ask readers to do?",
@@ -69,7 +69,7 @@ const CHECKOUT_BANK = [
   },
   {
     "id": "CHK-005",
-    "topic": "Checkout",
+    "topic": "Introduction & Cross-Text",
     "section": "Literary Concepts & Vocabulary",
     "ref": "Checkout — Moments of Discovery",
     "q": "What is the meaning of “intuition” as used in the vocabulary list?",
@@ -86,7 +86,7 @@ const CHECKOUT_BANK = [
   },
   {
     "id": "CHK-006",
-    "topic": "Checkout",
+    "topic": "Introduction & Cross-Text",
     "section": "Literary Concepts & Vocabulary",
     "ref": "Checkout — Moments of Discovery",
     "q": "What does “reverie” mean?",
@@ -103,7 +103,7 @@ const CHECKOUT_BANK = [
   },
   {
     "id": "CHK-007",
-    "topic": "Checkout",
+    "topic": "Checkouts — Story",
     "section": "Literary Concepts & Vocabulary",
     "ref": "Checkout — Moments of Discovery",
     "q": "In the story, “shards” refers to:",
@@ -120,7 +120,7 @@ const CHECKOUT_BANK = [
   },
   {
     "id": "CHK-008",
-    "topic": "Checkout",
+    "topic": "Checkouts — Story",
     "section": "Literary Concepts & Vocabulary",
     "ref": "Checkout — Moments of Discovery",
     "q": "What does “harried” mean?",
@@ -137,7 +137,7 @@ const CHECKOUT_BANK = [
   },
   {
     "id": "CHK-009",
-    "topic": "Checkout",
+    "topic": "Checkouts — Story",
     "section": "Literary Concepts & Vocabulary",
     "ref": "Checkout — Moments of Discovery",
     "q": "A “brazen” person is:",
@@ -154,7 +154,7 @@ const CHECKOUT_BANK = [
   },
   {
     "id": "CHK-010",
-    "topic": "Checkout",
+    "topic": "Checkouts — Story",
     "section": "Literary Concepts & Vocabulary",
     "ref": "Checkout — Moments of Discovery",
     "q": "What is “dishevelment”?",
@@ -171,7 +171,7 @@ const CHECKOUT_BANK = [
   },
   {
     "id": "CHK-011",
-    "topic": "Checkout",
+    "topic": "Checkouts — Story",
     "section": "Literary Concepts & Vocabulary",
     "ref": "Checkout — Moments of Discovery",
     "q": "What does “perverse” mean in the vocabulary list?",
@@ -188,7 +188,7 @@ const CHECKOUT_BANK = [
   },
   {
     "id": "CHK-012",
-    "topic": "Checkout",
+    "topic": "Checkouts — Story",
     "section": "Literary Concepts & Vocabulary",
     "ref": "Checkout — Moments of Discovery",
     "q": "To “articulate” an idea means to:",
@@ -205,7 +205,7 @@ const CHECKOUT_BANK = [
   },
   {
     "id": "CHK-013",
-    "topic": "Checkout",
+    "topic": "Checkouts — Story",
     "section": "Literary Concepts & Vocabulary",
     "ref": "Checkout — Moments of Discovery",
     "q": "What does “lingered” mean?",
@@ -222,7 +222,7 @@ const CHECKOUT_BANK = [
   },
   {
     "id": "CHK-014",
-    "topic": "Checkout",
+    "topic": "Fifteen — Poem",
     "section": "Literary Concepts & Vocabulary",
     "ref": "Checkout — Moments of Discovery",
     "q": "Which word means “shy or modest”?",
@@ -239,7 +239,7 @@ const CHECKOUT_BANK = [
   },
   {
     "id": "CHK-015",
-    "topic": "Checkout",
+    "topic": "Checkouts — Story",
     "section": "Literary Concepts & Vocabulary",
     "ref": "Checkout — Moments of Discovery",
     "q": "What is a “beveled” window?",
@@ -256,7 +256,7 @@ const CHECKOUT_BANK = [
   },
   {
     "id": "CHK-016",
-    "topic": "Checkout",
+    "topic": "Checkouts — Story",
     "section": "Checkouts – Story Comprehension",
     "ref": "Checkout — Moments of Discovery",
     "q": "To which city had the girl's parents moved her?",
@@ -273,7 +273,7 @@ const CHECKOUT_BANK = [
   },
   {
     "id": "CHK-017",
-    "topic": "Checkout",
+    "topic": "Checkouts — Story",
     "section": "Checkouts – Story Comprehension",
     "ref": "Checkout — Moments of Discovery",
     "q": "How does the girl's mother feel about the new house?",
@@ -290,7 +290,7 @@ const CHECKOUT_BANK = [
   },
   {
     "id": "CHK-018",
-    "topic": "Checkout",
+    "topic": "Checkouts — Story",
     "section": "Checkouts – Story Comprehension",
     "ref": "Checkout — Moments of Discovery",
     "q": "What does the girl secretly enjoy doing?",
@@ -307,7 +307,7 @@ const CHECKOUT_BANK = [
   },
   {
     "id": "CHK-019",
-    "topic": "Checkout",
+    "topic": "Checkouts — Story",
     "section": "Checkouts – Story Comprehension",
     "ref": "Checkout — Moments of Discovery",
     "q": "How does the girl feel while shopping in the supermarket?",
@@ -324,7 +324,7 @@ const CHECKOUT_BANK = [
   },
   {
     "id": "CHK-020",
-    "topic": "Checkout",
+    "topic": "Checkouts — Story",
     "section": "Checkouts – Story Comprehension",
     "ref": "Checkout — Moments of Discovery",
     "q": "What event first brings the girl and the bag boy into a memorable interaction?",
@@ -341,7 +341,7 @@ const CHECKOUT_BANK = [
   },
   {
     "id": "CHK-021",
-    "topic": "Checkout",
+    "topic": "Checkouts — Story",
     "section": "Checkouts – Story Comprehension",
     "ref": "Checkout — Moments of Discovery",
     "q": "What attracts the bag boy's attention to the girl?",
@@ -358,7 +358,7 @@ const CHECKOUT_BANK = [
   },
   {
     "id": "CHK-022",
-    "topic": "Checkout",
+    "topic": "Checkouts — Story",
     "section": "Checkouts – Story Comprehension",
     "ref": "Checkout — Moments of Discovery",
     "q": "Why does the bag boy feel awkward and dissatisfied with himself?",
@@ -375,7 +375,7 @@ const CHECKOUT_BANK = [
   },
   {
     "id": "CHK-023",
-    "topic": "Checkout",
+    "topic": "Checkouts — Story",
     "section": "Checkouts – Story Comprehension",
     "ref": "Checkout — Moments of Discovery",
     "q": "What does the girl find attractive about the bag boy?",
@@ -392,7 +392,7 @@ const CHECKOUT_BANK = [
   },
   {
     "id": "CHK-024",
-    "topic": "Checkout",
+    "topic": "Checkouts — Story",
     "section": "Checkouts – Story Comprehension",
     "ref": "Checkout — Moments of Discovery",
     "q": "How long does it take before the two see each other again?",
@@ -409,7 +409,7 @@ const CHECKOUT_BANK = [
   },
   {
     "id": "CHK-025",
-    "topic": "Checkout",
+    "topic": "Checkouts — Story",
     "section": "Checkouts – Story Comprehension",
     "ref": "Checkout — Moments of Discovery",
     "q": "What gives the girl an emotional anchor during her transition to life in Cincinnati?",
@@ -426,7 +426,7 @@ const CHECKOUT_BANK = [
   },
   {
     "id": "CHK-026",
-    "topic": "Checkout",
+    "topic": "Checkouts — Story",
     "section": "Checkouts – Story Comprehension",
     "ref": "Checkout — Moments of Discovery",
     "q": "What do the girl and the bag boy do when they finally see each other again?",
@@ -443,7 +443,7 @@ const CHECKOUT_BANK = [
   },
   {
     "id": "CHK-027",
-    "topic": "Checkout",
+    "topic": "Checkouts — Story",
     "section": "Checkouts – Story Comprehension",
     "ref": "Checkout — Moments of Discovery",
     "q": "Why does the girl not bring her cart to the bag boy's checkout line?",
@@ -460,7 +460,7 @@ const CHECKOUT_BANK = [
   },
   {
     "id": "CHK-028",
-    "topic": "Checkout",
+    "topic": "Checkouts — Story",
     "section": "Checkouts – Story Comprehension",
     "ref": "Checkout — Moments of Discovery",
     "q": "What happens to the bag boy after the girl leaves the supermarket?",
@@ -477,7 +477,7 @@ const CHECKOUT_BANK = [
   },
   {
     "id": "CHK-029",
-    "topic": "Checkout",
+    "topic": "Checkouts — Story",
     "section": "Checkouts – Story Comprehension",
     "ref": "Checkout — Moments of Discovery",
     "q": "How does the story end?",
@@ -494,7 +494,7 @@ const CHECKOUT_BANK = [
   },
   {
     "id": "CHK-030",
-    "topic": "Checkout",
+    "topic": "Checkouts — Story",
     "section": "Checkouts – Literary Analysis",
     "ref": "Checkout — Moments of Discovery",
     "q": "What is ironic about the girl's love of grocery shopping?",
@@ -511,7 +511,7 @@ const CHECKOUT_BANK = [
   },
   {
     "id": "CHK-031",
-    "topic": "Checkout",
+    "topic": "Checkouts — Story",
     "section": "Checkouts – Literary Analysis",
     "ref": "Checkout — Moments of Discovery",
     "q": "What is ironic about the teenagers' response when they meet again?",
@@ -528,7 +528,7 @@ const CHECKOUT_BANK = [
   },
   {
     "id": "CHK-032",
-    "topic": "Checkout",
+    "topic": "Checkouts — Story",
     "section": "Checkouts – Literary Analysis",
     "ref": "Checkout — Moments of Discovery",
     "q": "What contrast makes the bag boy especially appealing to the girl?",
@@ -545,7 +545,7 @@ const CHECKOUT_BANK = [
   },
   {
     "id": "CHK-033",
-    "topic": "Checkout",
+    "topic": "Checkouts — Story",
     "section": "Checkouts – Literary Analysis",
     "ref": "Checkout — Moments of Discovery",
     "q": "Which statement best expresses the narrator's observation about missed opportunities?",
@@ -562,7 +562,7 @@ const CHECKOUT_BANK = [
   },
   {
     "id": "CHK-034",
-    "topic": "Checkout",
+    "topic": "Checkouts — Story",
     "section": "Checkouts – Literary Analysis",
     "ref": "Checkout — Moments of Discovery",
     "q": "Why is the ending of “Checkouts” considered an unresolved or missed connection?",
@@ -579,7 +579,7 @@ const CHECKOUT_BANK = [
   },
   {
     "id": "CHK-035",
-    "topic": "Checkout",
+    "topic": "Fifteen — Poem",
     "section": "Fifteen – Poem Comprehension",
     "ref": "Checkout — Moments of Discovery",
     "q": "Where does the speaker find the motorcycle?",
@@ -596,7 +596,7 @@ const CHECKOUT_BANK = [
   },
   {
     "id": "CHK-036",
-    "topic": "Checkout",
+    "topic": "Fifteen — Poem",
     "section": "Fifteen – Poem Comprehension",
     "ref": "Checkout — Moments of Discovery",
     "q": "What condition is the motorcycle in when the speaker finds it?",
@@ -613,7 +613,7 @@ const CHECKOUT_BANK = [
   },
   {
     "id": "CHK-037",
-    "topic": "Checkout",
+    "topic": "Fifteen — Poem",
     "section": "Fifteen – Poem Comprehension",
     "ref": "Checkout — Moments of Discovery",
     "q": "How old is the speaker?",
@@ -630,7 +630,7 @@ const CHECKOUT_BANK = [
   },
   {
     "id": "CHK-038",
-    "topic": "Checkout",
+    "topic": "Fifteen — Poem",
     "section": "Fifteen – Poem Comprehension",
     "ref": "Checkout — Moments of Discovery",
     "q": "Which words help make the motorcycle seem human?",
@@ -647,7 +647,7 @@ const CHECKOUT_BANK = [
   },
   {
     "id": "CHK-039",
-    "topic": "Checkout",
+    "topic": "Fifteen — Poem",
     "section": "Fifteen – Poem Comprehension",
     "ref": "Checkout — Moments of Discovery",
     "q": "What does the speaker imagine doing with the motorcycle?",
@@ -664,7 +664,7 @@ const CHECKOUT_BANK = [
   },
   {
     "id": "CHK-040",
-    "topic": "Checkout",
+    "topic": "Fifteen — Poem",
     "section": "Fifteen – Poem Comprehension",
     "ref": "Checkout — Moments of Discovery",
     "q": "What interrupts the speaker's fantasy?",
@@ -681,7 +681,7 @@ const CHECKOUT_BANK = [
   },
   {
     "id": "CHK-041",
-    "topic": "Checkout",
+    "topic": "Fifteen — Poem",
     "section": "Fifteen – Poem Comprehension",
     "ref": "Checkout — Moments of Discovery",
     "q": "How does the speaker help the motorcycle's owner?",
@@ -698,7 +698,7 @@ const CHECKOUT_BANK = [
   },
   {
     "id": "CHK-042",
-    "topic": "Checkout",
+    "topic": "Fifteen — Poem",
     "section": "Fifteen – Poem Comprehension",
     "ref": "Checkout — Moments of Discovery",
     "q": "What does the owner do before riding away?",
@@ -715,7 +715,7 @@ const CHECKOUT_BANK = [
   },
   {
     "id": "CHK-043",
-    "topic": "Checkout",
+    "topic": "Fifteen — Poem",
     "section": "Fifteen – Literary Analysis",
     "ref": "Checkout — Moments of Discovery",
     "q": "What contrast is central to “Fifteen”?",
@@ -732,7 +732,7 @@ const CHECKOUT_BANK = [
   },
   {
     "id": "CHK-044",
-    "topic": "Checkout",
+    "topic": "Fifteen — Poem",
     "section": "Fifteen – Literary Analysis",
     "ref": "Checkout — Moments of Discovery",
     "q": "What message does the poem convey about fantasy and reality?",
@@ -749,7 +749,7 @@ const CHECKOUT_BANK = [
   },
   {
     "id": "CHK-045",
-    "topic": "Checkout",
+    "topic": "Introduction & Cross-Text",
     "section": "Cross-Text Understanding",
     "ref": "Checkout — Moments of Discovery",
     "q": "Both “Checkouts” and “Fifteen” are presented in a unit whose shared theme is self-discovery.",
@@ -760,7 +760,7 @@ const CHECKOUT_BANK = [
   },
   {
     "id": "CHK-046",
-    "topic": "Checkout",
+    "topic": "Checkouts — Story",
     "section": "Checkouts – Story Comprehension",
     "ref": "Checkout — Moments of Discovery",
     "q": "The girl openly tells her parents how much she enjoys grocery shopping.",
@@ -771,7 +771,7 @@ const CHECKOUT_BANK = [
   },
   {
     "id": "CHK-047",
-    "topic": "Checkout",
+    "topic": "Checkouts — Story",
     "section": "Checkouts – Story Comprehension",
     "ref": "Checkout — Moments of Discovery",
     "q": "The bag boy and the girl see each other again after four weeks.",
@@ -782,7 +782,7 @@ const CHECKOUT_BANK = [
   },
   {
     "id": "CHK-048",
-    "topic": "Checkout",
+    "topic": "Checkouts — Story",
     "section": "Checkouts – Literary Analysis",
     "ref": "Checkout — Moments of Discovery",
     "q": "When the teenagers meet again, both openly reveal that they have been thinking about each other.",
@@ -793,7 +793,7 @@ const CHECKOUT_BANK = [
   },
   {
     "id": "CHK-049",
-    "topic": "Checkout",
+    "topic": "Checkouts — Story",
     "section": "Checkouts – Story Comprehension",
     "ref": "Checkout — Moments of Discovery",
     "q": "The bag boy eventually becomes bored with his supermarket job.",
@@ -804,7 +804,7 @@ const CHECKOUT_BANK = [
   },
   {
     "id": "CHK-050",
-    "topic": "Checkout",
+    "topic": "Fifteen — Poem",
     "section": "Fifteen – Poem Comprehension",
     "ref": "Checkout — Moments of Discovery",
     "q": "The speaker finds the motorcycle with its engine running.",
@@ -815,7 +815,7 @@ const CHECKOUT_BANK = [
   },
   {
     "id": "CHK-051",
-    "topic": "Checkout",
+    "topic": "Fifteen — Poem",
     "section": "Fifteen – Poem Comprehension",
     "ref": "Checkout — Moments of Discovery",
     "q": "The motorcycle's owner is uninjured when the speaker finds him.",
@@ -826,7 +826,7 @@ const CHECKOUT_BANK = [
   },
   {
     "id": "CHK-052",
-    "topic": "Checkout",
+    "topic": "Fifteen — Poem",
     "section": "Fifteen – Poem Comprehension",
     "ref": "Checkout — Moments of Discovery",
     "q": "The speaker rides away on the motorcycle at the end of the poem.",
@@ -837,7 +837,7 @@ const CHECKOUT_BANK = [
   },
   {
     "id": "CHK-053",
-    "topic": "Checkout",
+    "topic": "Fifteen — Poem",
     "section": "Literary Concepts & Vocabulary",
     "ref": "Checkout — Moments of Discovery",
     "q": "The word “demure” means shamelessly bold.",
@@ -848,7 +848,7 @@ const CHECKOUT_BANK = [
   },
   {
     "id": "CHK-054",
-    "topic": "Checkout",
+    "topic": "Introduction & Cross-Text",
     "section": "Cross-Text Understanding",
     "ref": "Checkout — Moments of Discovery",
     "q": "Both selections show young characters encountering experiences that prompt reflection or discovery.",
@@ -859,7 +859,7 @@ const CHECKOUT_BANK = [
   },
   {
     "id": "CHK-055",
-    "topic": "Checkout",
+    "topic": "Checkouts — Story",
     "section": "Checkouts – Comprehension",
     "ref": "Checkout — Moments of Discovery",
     "q": "Explain why the supermarket becomes a source of happiness and comfort for the girl.",
@@ -874,7 +874,7 @@ const CHECKOUT_BANK = [
   },
   {
     "id": "CHK-056",
-    "topic": "Checkout",
+    "topic": "Checkouts — Story",
     "section": "Checkouts – Literary Analysis",
     "ref": "Checkout — Moments of Discovery",
     "q": "Explain the irony in the way the girl and the bag boy behave when they finally meet again.",
@@ -890,7 +890,7 @@ const CHECKOUT_BANK = [
   },
   {
     "id": "CHK-057",
-    "topic": "Checkout",
+    "topic": "Checkouts — Story",
     "section": "Checkouts – Literary Analysis",
     "ref": "Checkout — Moments of Discovery",
     "q": "How does the girl's attraction to the bag boy contrast with her feelings about her new home?",
@@ -906,7 +906,7 @@ const CHECKOUT_BANK = [
   },
   {
     "id": "CHK-058",
-    "topic": "Checkout",
+    "topic": "Fifteen — Poem",
     "section": "Fifteen – Comprehension",
     "ref": "Checkout — Moments of Discovery",
     "q": "Describe the difference between what the speaker imagines and what actually happens.",
@@ -922,7 +922,7 @@ const CHECKOUT_BANK = [
   },
   {
     "id": "CHK-059",
-    "topic": "Checkout",
+    "topic": "Fifteen — Poem",
     "section": "Fifteen – Literary Analysis",
     "ref": "Checkout — Moments of Discovery",
     "q": "What does the speaker's decision to help the injured owner reveal about him?",
@@ -937,7 +937,7 @@ const CHECKOUT_BANK = [
   },
   {
     "id": "CHK-060",
-    "topic": "Checkout",
+    "topic": "Introduction & Cross-Text",
     "section": "Cross-Text Understanding",
     "ref": "Checkout — Moments of Discovery",
     "q": "Identify one important similarity and one difference between the experiences in “Checkouts” and “Fifteen.”",
