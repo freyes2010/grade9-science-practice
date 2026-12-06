@@ -30,6 +30,7 @@ jobs:
       - name: Prepare site files
         run: |
           mkdir _site
+          # Fresh deployment run after resolving the duplicate-artifact retry.
           # Include all independent practice sites in the Pages artifact.
           cp -R index.html assets world-history world-history.html gestion-documental _site/
           if [ -f .nojekyll ]; then cp .nojekyll _site/.nojekyll; fi
